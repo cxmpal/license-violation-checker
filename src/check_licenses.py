@@ -98,5 +98,4 @@ def main():
         sys.exit(0)  # 0 tells GitHub that everything PASSED (green checkmark)
 
 
-# Start the program
 main()
